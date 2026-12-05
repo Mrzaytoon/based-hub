@@ -108,6 +108,15 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   the gun in your hand fires (held for automatics, tapped at the gun's own rate for pistols, snipers and
   shotguns, only within the weapon's range, never with a grenade or the bomb), and an aim assist with an
   FOV circle. Every switch is off by default.
+- **Voxel Wars**: ESP, aim help and match helpers in tabs of their own. Boxes, names, health, the gun in
+  hand, distance, skeletons, chams and flags (aiming at you, spawn shield, flagged by the game), a dim box
+  where an enemy was last seen, off-screen arrows, a radar, and enemy explosives, vehicles and airstrikes
+  marked. Lock & fire snaps onto anyone in the circle and shoots with the gun's own trigger, aiming for
+  each gun's own bullet drop and flight time, scoping in first when the target is further than the hip
+  can hit, and going for the chest at long range; or an aim assist on a key and a triggerbot of their own.
+  Auto vote for the modes and maps you like, quest rewards claimed, and the game's pop-ups shut. The game
+  marks aim it does not like for everyone to see: Lock & fire switches itself off when that happens. Every
+  switch is off by default but the one that shuts the pop-ups.
 - **Keys** and **Settings**: every key on a keyboard you can click, themes, scale, configs, and share
   codes that give someone else your whole setup exactly as it runs (a code that was cut short or damaged
   in a paste says so).
