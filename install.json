@@ -1,9 +1,9 @@
 {
  "format": 1,
- "build": "20261205.1452",
- "commit": "1ed1a2b317ba72c0a6ccef087093b799cb068283",
+ "build": "20261210.1638",
+ "commit": "3537f11ce44b951cca6a640f88e74c50bb929052",
  "hub": {
-  "size": 2657730
+  "size": 2966339
  },
  "files": {
   "fonts/Archivo-ExpandedBlack.ttf": {
@@ -708,6 +708,1261 @@
       "prefix": "board/hd/bhb1_h_",
       "from": 200,
       "to": 242,
+      "digits": 4,
+      "ext": ".jpg"
+     }
+    ]
+   }
+  ]
+ },
+ "wraith": {
+  "all": false,
+  "files": {
+   "wraith/bhw2_audio.ogg": {
+    "size": 807747,
+    "stamp": "82cb5790"
+   }
+  },
+  "sets": [
+   {
+    "name": "ultra",
+    "minHeight": 800,
+    "size": 297742036,
+    "packs": [
+     {
+      "at": "packs/ultra_bhw2_l_0000.pack",
+      "size": 858922,
+      "stamp": "470abf31",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 0,
+      "to": 49,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0050.pack",
+      "size": 2135264,
+      "stamp": "1fa09077",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 50,
+      "to": 99,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0100.pack",
+      "size": 4085861,
+      "stamp": "7c6448c7",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 100,
+      "to": 149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0150.pack",
+      "size": 4115193,
+      "stamp": "e38f0ab1",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 150,
+      "to": 199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0200.pack",
+      "size": 3793967,
+      "stamp": "77d2114f",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 200,
+      "to": 249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0250.pack",
+      "size": 2907508,
+      "stamp": "afa29ba2",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 250,
+      "to": 299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0300.pack",
+      "size": 1225700,
+      "stamp": "ef450320",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 300,
+      "to": 349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0350.pack",
+      "size": 1541378,
+      "stamp": "da27492b",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 350,
+      "to": 399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0400.pack",
+      "size": 3106900,
+      "stamp": "f5b95c24",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 400,
+      "to": 449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0450.pack",
+      "size": 3952359,
+      "stamp": "d6ea453f",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 450,
+      "to": 499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0500.pack",
+      "size": 3999492,
+      "stamp": "597a22dd",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 500,
+      "to": 549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0550.pack",
+      "size": 5409949,
+      "stamp": "e8129a9e",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 550,
+      "to": 599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0600.pack",
+      "size": 5218377,
+      "stamp": "6ea16344",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 600,
+      "to": 649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0650.pack",
+      "size": 5126343,
+      "stamp": "7ce8e69a",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 650,
+      "to": 699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0700.pack",
+      "size": 4935353,
+      "stamp": "60adef46",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 700,
+      "to": 749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0750.pack",
+      "size": 2807217,
+      "stamp": "4a97ee41",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 750,
+      "to": 799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0800.pack",
+      "size": 2787881,
+      "stamp": "fb1f784f",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 800,
+      "to": 849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0850.pack",
+      "size": 3124632,
+      "stamp": "b638a978",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 850,
+      "to": 899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0900.pack",
+      "size": 3480080,
+      "stamp": "1b84c496",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 900,
+      "to": 949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_0950.pack",
+      "size": 3540369,
+      "stamp": "ff7a8148",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 950,
+      "to": 999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1000.pack",
+      "size": 3140972,
+      "stamp": "48f2e87f",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1000,
+      "to": 1049,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1050.pack",
+      "size": 6006146,
+      "stamp": "0a617edf",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1050,
+      "to": 1099,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1100.pack",
+      "size": 8126848,
+      "stamp": "e5790fd4",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1100,
+      "to": 1149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1150.pack",
+      "size": 8520079,
+      "stamp": "b529072c",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1150,
+      "to": 1199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1200.pack",
+      "size": 5670444,
+      "stamp": "36e938c5",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1200,
+      "to": 1249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1250.pack",
+      "size": 2748899,
+      "stamp": "8cee0425",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1250,
+      "to": 1299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1300.pack",
+      "size": 3536492,
+      "stamp": "0920978e",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1300,
+      "to": 1349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1350.pack",
+      "size": 4742850,
+      "stamp": "6a987e2b",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1350,
+      "to": 1399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1400.pack",
+      "size": 5310652,
+      "stamp": "7da21000",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1400,
+      "to": 1449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1450.pack",
+      "size": 4890920,
+      "stamp": "6b867cac",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1450,
+      "to": 1499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1500.pack",
+      "size": 4553555,
+      "stamp": "5494a9a5",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1500,
+      "to": 1549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1550.pack",
+      "size": 4297272,
+      "stamp": "2ce39708",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1550,
+      "to": 1599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1600.pack",
+      "size": 4199048,
+      "stamp": "0390d0d6",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1600,
+      "to": 1649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1650.pack",
+      "size": 7340828,
+      "stamp": "d94a3a00",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1650,
+      "to": 1699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1700.pack",
+      "size": 4850146,
+      "stamp": "e3f47d5a",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1700,
+      "to": 1749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1750.pack",
+      "size": 4431977,
+      "stamp": "595e6540",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1750,
+      "to": 1799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1800.pack",
+      "size": 2358632,
+      "stamp": "2402c09c",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1800,
+      "to": 1849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1850.pack",
+      "size": 1653094,
+      "stamp": "9f3a69f8",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1850,
+      "to": 1899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1900.pack",
+      "size": 1537729,
+      "stamp": "d5f82966",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1900,
+      "to": 1949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_1950.pack",
+      "size": 1744384,
+      "stamp": "0a109507",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 1950,
+      "to": 1999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_l_2000.pack",
+      "size": 1048174,
+      "stamp": "425c415a",
+      "prefix": "wraith/ultra/bhw2_l_",
+      "from": 2000,
+      "to": 2039,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0000.pack",
+      "size": 831155,
+      "stamp": "bdbeef0e",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 0,
+      "to": 49,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0050.pack",
+      "size": 1873028,
+      "stamp": "8978e61e",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 50,
+      "to": 99,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0100.pack",
+      "size": 3483355,
+      "stamp": "f4088853",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 100,
+      "to": 149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0150.pack",
+      "size": 3781060,
+      "stamp": "8a945a98",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 150,
+      "to": 199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0200.pack",
+      "size": 4179425,
+      "stamp": "83d519b5",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 200,
+      "to": 249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0250.pack",
+      "size": 3298116,
+      "stamp": "cc6cb9aa",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 250,
+      "to": 299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0300.pack",
+      "size": 2019793,
+      "stamp": "d20674e4",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 300,
+      "to": 349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0350.pack",
+      "size": 2493657,
+      "stamp": "64777e60",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 350,
+      "to": 399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0400.pack",
+      "size": 2907113,
+      "stamp": "42a632bb",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 400,
+      "to": 449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0450.pack",
+      "size": 3619806,
+      "stamp": "af4d2e6b",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 450,
+      "to": 499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0500.pack",
+      "size": 4369514,
+      "stamp": "49accef1",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 500,
+      "to": 549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0550.pack",
+      "size": 4856036,
+      "stamp": "8b0c1731",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 550,
+      "to": 599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0600.pack",
+      "size": 5750269,
+      "stamp": "219bded3",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 600,
+      "to": 649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0650.pack",
+      "size": 5401860,
+      "stamp": "fdcf7b83",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 650,
+      "to": 699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0700.pack",
+      "size": 4932306,
+      "stamp": "0da6fa74",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 700,
+      "to": 749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0750.pack",
+      "size": 2761809,
+      "stamp": "15cc1d89",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 750,
+      "to": 799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0800.pack",
+      "size": 2198262,
+      "stamp": "88d02194",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 800,
+      "to": 849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0850.pack",
+      "size": 1909053,
+      "stamp": "2ec7e5ab",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 850,
+      "to": 899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0900.pack",
+      "size": 2749444,
+      "stamp": "bac8718c",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 900,
+      "to": 949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_0950.pack",
+      "size": 2813813,
+      "stamp": "135976dc",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 950,
+      "to": 999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1000.pack",
+      "size": 1857651,
+      "stamp": "cdcfb9f5",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1000,
+      "to": 1049,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1050.pack",
+      "size": 2440831,
+      "stamp": "e7c1d6ac",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1050,
+      "to": 1099,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1100.pack",
+      "size": 4368380,
+      "stamp": "6390d039",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1100,
+      "to": 1149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1150.pack",
+      "size": 5745774,
+      "stamp": "b252aab5",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1150,
+      "to": 1199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1200.pack",
+      "size": 5007953,
+      "stamp": "47d12bc0",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1200,
+      "to": 1249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1250.pack",
+      "size": 2332580,
+      "stamp": "59fd02b4",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1250,
+      "to": 1299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1300.pack",
+      "size": 2872648,
+      "stamp": "9ba40b7c",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1300,
+      "to": 1349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1350.pack",
+      "size": 3886172,
+      "stamp": "551fba86",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1350,
+      "to": 1399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1400.pack",
+      "size": 4616397,
+      "stamp": "e19fbece",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1400,
+      "to": 1449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1450.pack",
+      "size": 4848864,
+      "stamp": "55a26f4c",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1450,
+      "to": 1499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1500.pack",
+      "size": 3517786,
+      "stamp": "1d2cc666",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1500,
+      "to": 1549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1550.pack",
+      "size": 3094501,
+      "stamp": "a5833409",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1550,
+      "to": 1599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1600.pack",
+      "size": 4840756,
+      "stamp": "29c7f47a",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1600,
+      "to": 1649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1650.pack",
+      "size": 5501912,
+      "stamp": "71b08316",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1650,
+      "to": 1699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1700.pack",
+      "size": 5097072,
+      "stamp": "37601ab6",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1700,
+      "to": 1749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1750.pack",
+      "size": 3975877,
+      "stamp": "0b39b89f",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1750,
+      "to": 1799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1800.pack",
+      "size": 2364181,
+      "stamp": "39d58069",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1800,
+      "to": 1849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1850.pack",
+      "size": 1552691,
+      "stamp": "c15ae13e",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1850,
+      "to": 1899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1900.pack",
+      "size": 1717775,
+      "stamp": "99dd1cf5",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1900,
+      "to": 1949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_1950.pack",
+      "size": 1892589,
+      "stamp": "9b1de4e6",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 1950,
+      "to": 1999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/ultra_bhw2_r_2000.pack",
+      "size": 1118886,
+      "stamp": "e8c34e85",
+      "prefix": "wraith/ultra/bhw2_r_",
+      "from": 2000,
+      "to": 2039,
+      "digits": 4,
+      "ext": ".jpg"
+     }
+    ]
+   },
+   {
+    "name": "hd",
+    "minHeight": 0,
+    "size": 131890427,
+    "packs": [
+     {
+      "at": "packs/hd_bhw2_h_0000.pack",
+      "size": 624208,
+      "stamp": "8dcfe588",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 0,
+      "to": 49,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0050.pack",
+      "size": 1760565,
+      "stamp": "6ac1bf2f",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 50,
+      "to": 99,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0100.pack",
+      "size": 3415736,
+      "stamp": "d9913eaf",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 100,
+      "to": 149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0150.pack",
+      "size": 3544169,
+      "stamp": "3331cf2e",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 150,
+      "to": 199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0200.pack",
+      "size": 3483355,
+      "stamp": "85aa1d1b",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 200,
+      "to": 249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0250.pack",
+      "size": 2701702,
+      "stamp": "b4763987",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 250,
+      "to": 299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0300.pack",
+      "size": 1390964,
+      "stamp": "6452b51e",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 300,
+      "to": 349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0350.pack",
+      "size": 1758174,
+      "stamp": "b7b8c5b6",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 350,
+      "to": 399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0400.pack",
+      "size": 2695317,
+      "stamp": "43506f20",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 400,
+      "to": 449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0450.pack",
+      "size": 3428134,
+      "stamp": "978f2143",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 450,
+      "to": 499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0500.pack",
+      "size": 3869315,
+      "stamp": "71fc4f21",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 500,
+      "to": 549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0550.pack",
+      "size": 4888444,
+      "stamp": "1af38738",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 550,
+      "to": 599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0600.pack",
+      "size": 5111403,
+      "stamp": "d469f89a",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 600,
+      "to": 649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0650.pack",
+      "size": 4852651,
+      "stamp": "9455de55",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 650,
+      "to": 699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0700.pack",
+      "size": 4554226,
+      "stamp": "764376f1",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 700,
+      "to": 749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0750.pack",
+      "size": 2410203,
+      "stamp": "fd3e1aa8",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 750,
+      "to": 799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0800.pack",
+      "size": 2103578,
+      "stamp": "e0049dd9",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 800,
+      "to": 849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0850.pack",
+      "size": 2173673,
+      "stamp": "b9fff4e4",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 850,
+      "to": 899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0900.pack",
+      "size": 2680806,
+      "stamp": "ba3bd275",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 900,
+      "to": 949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_0950.pack",
+      "size": 2735803,
+      "stamp": "7017ef4a",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 950,
+      "to": 999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1000.pack",
+      "size": 2143254,
+      "stamp": "71cb2b67",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1000,
+      "to": 1049,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1050.pack",
+      "size": 3650243,
+      "stamp": "a7e24698",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1050,
+      "to": 1099,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1100.pack",
+      "size": 5297837,
+      "stamp": "f7019258",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1100,
+      "to": 1149,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1150.pack",
+      "size": 6049948,
+      "stamp": "f67178a3",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1150,
+      "to": 1199,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1200.pack",
+      "size": 4891815,
+      "stamp": "621d4401",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1200,
+      "to": 1249,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1250.pack",
+      "size": 2160951,
+      "stamp": "7427494e",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1250,
+      "to": 1299,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1300.pack",
+      "size": 2752061,
+      "stamp": "6ff175ae",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1300,
+      "to": 1349,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1350.pack",
+      "size": 3702856,
+      "stamp": "29d3bc8f",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1350,
+      "to": 1399,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1400.pack",
+      "size": 4404657,
+      "stamp": "c51a516d",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1400,
+      "to": 1449,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1450.pack",
+      "size": 4325981,
+      "stamp": "06357426",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1450,
+      "to": 1499,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1500.pack",
+      "size": 3615650,
+      "stamp": "01d4a4c6",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1500,
+      "to": 1549,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1550.pack",
+      "size": 3419548,
+      "stamp": "5c20a39c",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1550,
+      "to": 1599,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1600.pack",
+      "size": 4135430,
+      "stamp": "49b58696",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1600,
+      "to": 1649,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1650.pack",
+      "size": 5858380,
+      "stamp": "c1d1dbfc",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1650,
+      "to": 1699,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1700.pack",
+      "size": 4385477,
+      "stamp": "88b88cb1",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1700,
+      "to": 1749,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1750.pack",
+      "size": 3771085,
+      "stamp": "97d9cedb",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1750,
+      "to": 1799,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1800.pack",
+      "size": 2107551,
+      "stamp": "311fbb67",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1800,
+      "to": 1849,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1850.pack",
+      "size": 1376184,
+      "stamp": "434dac9e",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1850,
+      "to": 1899,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1900.pack",
+      "size": 1351678,
+      "stamp": "70685708",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1900,
+      "to": 1949,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_1950.pack",
+      "size": 1467505,
+      "stamp": "0600c9c7",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 1950,
+      "to": 1999,
+      "digits": 4,
+      "ext": ".jpg"
+     },
+     {
+      "at": "packs/hd_bhw2_h_2000.pack",
+      "size": 839910,
+      "stamp": "0a0a3e6c",
+      "prefix": "wraith/hd/bhw2_h_",
+      "from": 2000,
+      "to": 2039,
       "digits": 4,
       "ext": ".jpg"
      }
