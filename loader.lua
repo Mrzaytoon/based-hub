@@ -156,7 +156,7 @@ end
 -- they are only ever written inside the hub's two film folders.
 local function filmFolder(prefix)
   -- (one folder per film: a pack is only ever unpacked into one of them)
-  for _, folder in ipairs({ "film", "board", "lotion", "brand", "richard" }) do
+  for _, folder in ipairs({ "film", "board", "wraith", "lotion", "brand", "richard" }) do
     if string.match(prefix, "^" .. folder .. "/[%w_%-/]+$") ~= nil then return true end
   end
   return false
@@ -527,8 +527,8 @@ local function install()
     -- already downloaded: nothing to fetch, nothing to show, the hub starts
     local films = {}
     if list then
-      -- (the lotion film first: it is the intro everyone starts on, so it is the one most wanted here)
-      for _, film in ipairs({ { key = "lotion", name = "the lotion intro" }, { key = "brand", name = "the brand intro" }, { key = "film", name = "the intro film" },
+      -- (the WRAITH film first: it is the intro everyone starts on (2026-12-07), so it is the one most wanted here)
+      for _, film in ipairs({ { key = "wraith", name = "the WRAITH intro" }, { key = "lotion", name = "the lotion intro" }, { key = "brand", name = "the brand intro" }, { key = "film", name = "the intro film" },
         { key = "board", name = "the Home film" }, { key = "richard", name = "the Neverlose vs BASED intro" } }) do
         film.plan = filmPlan(list[film.key], record, film.name)
         if film.plan then films[#films + 1] = film end

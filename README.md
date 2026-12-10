@@ -117,6 +117,20 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   Auto vote for the modes and maps you like, quest rewards claimed, and the game's pop-ups shut. The game
   marks aim it does not like for everyone to see: Lock & fire switches itself off when that happens. Every
   switch is off by default but the one that shuts the pop-ups.
+- **Bee Swarm Simulator**: an auto farm in tabs of its own. It learns each field's pollen rate and farms
+  where it earns most, takes the tokens, makes honey at the pad, fills the hive, buys and wears the next
+  tool and bag, takes and turns in every NPC's quests, uses dispensers and collects the map's treasures
+  once. Not perfect yet: a rework is planned.
+- **Steal An Egg**: an auto farm. It steals eggs past the guards, plants and hatches them, wears the best
+  and rides the treadmill for speed; it walks for real at the speed the server allows (one account went
+  from 0 to 721 money a second without losing an egg).
+- **Snipe For Animals**: an auto farm in tabs of its own. Every shot taken the moment the lock is ready,
+  range training with every x2 taken, pets, the shop, bounties and rewards; the game's pop-ups shut.
+- **Build an AI**: an auto farm that plays the whole game: it builds machines from the best parts it can
+  afford (the old ones swapped out and sold), wires them, trains the model and fixes every glitch, resets
+  breakers, moves up from the garage to the warehouse, and there builds racks of server nodes, with the
+  drop splitters, power strips, network switch and AC the room needs. Machines stand in neat rows; nothing
+  is left in the way. One account went from 4 to 15,430 TF hands off. Robux is never asked for.
 - **Keys** and **Settings**: every key on a keyboard you can click, themes, scale, configs, and share
   codes that give someone else your whole setup exactly as it runs (a code that was cut short or damaged
   in a paste says so).
@@ -127,7 +141,8 @@ Rest the mouse on any control and it says what it does.
 
 A fresh install starts with the author's own setup. Anything you change is saved on your
 machine, in `BasedHub/prefs.json` and `BasedHub/config/`, and an update never touches those: what
-you saved always wins.
+you saved always wins. The look you give a game (sky, colour grade, your character, lighting, zoom)
+stays in that game, in `BasedHub/visuals/`: Settings › On screen › Visuals stay in their game.
 
 ## Files
 
