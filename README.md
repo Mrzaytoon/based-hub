@@ -88,7 +88,10 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   own, haki kept on, abilities bought as Beli allows, fruits fetched and stored (you choose which ones
   it goes for), chests between fights,
   the Saber quest done from start to end, and an Autopilot that runs all of it with one switch. A watch
-  over every job puts a stalled one right by itself. More is built and not yet proven on the live game:
+  over every job puts a stalled one right by itself. An Unlocks tab works through the fighting styles up
+  to Godhuman, the bosses' drops, rainbow haki and observation training, and a set of tweaks adds a fast
+  attack, a chest run and abilities without their waits (each off until you turn it on, none of it proven
+  on the live game yet). More is built and not yet proven on the live game:
   bosses, raids, the sea, races, the fruit dealers and the trip to the Second Sea. In this game only
   Visuals is kept from the tools above. Every switch is off by default, and nothing is ever bought with
   Robux.
@@ -117,10 +120,14 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   Auto vote for the modes and maps you like, quest rewards claimed, and the game's pop-ups shut. The game
   marks aim it does not like for everyone to see: Lock & fire switches itself off when that happens. Every
   switch is off by default but the one that shuts the pop-ups.
-- **Bee Swarm Simulator**: an auto farm in tabs of its own. It learns each field's pollen rate and farms
-  where it earns most, takes the tokens, makes honey at the pad, fills the hive, buys and wears the next
-  tool and bag, takes and turns in every NPC's quests, uses dispensers and collects the map's treasures
-  once. Not perfect yet: a rework is planned.
+- **Bee Swarm Simulator**: an auto farm in tabs of its own, all of it on one Full auto button. It learns
+  each field's pollen rate and farms where it earns most, running inside a field like a player and gliding
+  only between places; it takes the tokens, goes to sprouts and puffshrooms, makes honey at the pad, hatches
+  every egg into the hive, buys and wears the next tool, bag and sprinkler, takes and turns in every NPC's
+  quests, uses dispensers, and collects the map's treasures and hidden stickers. A Monsters tab times every
+  mob and boss and hunts the ones your bees can take for their loot, keeping away from all of them at once;
+  the farm stays out of a field with a Vicious Bee or anything too strong. A lighter-game switch, the
+  session's numbers, and reports to your own Discord webhook. Robux and trades are never touched.
 - **Steal An Egg**: an auto farm. It steals eggs past the guards, plants and hatches them, wears the best
   and rides the treadmill for speed; it walks for real at the speed the server allows (one account went
   from 0 to 721 money a second without losing an egg).
