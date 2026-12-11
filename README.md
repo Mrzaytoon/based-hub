@@ -147,6 +147,14 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   chance if you want it to look human. Ball ESP with its target and a time-to-impact readout, playtime
   rewards and free wheel spins claimed (never a paid spin), and any sword in the game on your character,
   seen only by you. Auto parry is on by default.
+- **Adopt Me!**: an auto farm for the whole game. The gingerbread on the main map: all 160 pieces every
+  round, taken the moment a round starts, the pile cashed in, and presents given to players in the server
+  for more. Every need of every pet you have out, and your own as a baby: food, drink, bath, sleep, potty,
+  walks and rides, school, the salon, parties, camping, mystery needs and more, each done the game's own way
+  by teleport. Most bucks puts it all on at once. Free claims taken (advent, achievements, daily tasks,
+  paychecks), eggs, gifts and potions if you want them, neons, the pet pen, trades with your own accounts, a
+  licence quiz solver and a Discord webhook. The game's pop-ups are shut and its questions answered for you:
+  never yes to a trip away or anything that costs. Robux is never asked for.
 - **Keys** and **Settings**: every key on a keyboard you can click, themes, scale, configs, and share
   codes that give someone else your whole setup exactly as it runs (a code that was cut short or damaged
   in a paste says so).
