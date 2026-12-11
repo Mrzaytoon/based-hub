@@ -138,6 +138,15 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   breakers, moves up from the garage to the warehouse, and there builds racks of server nodes, with the
   drop splitters, power strips, network switch and AC the room needs. Machines stand in neat rows; nothing
   is left in the way. One account went from 4 to 15,430 TF hands off. Robux is never asked for.
+- **Blade Ball**: an auto parry and more, in tabs of their own. It parries by pressing your own Block key at
+  the moment the ball reaches the server's parry range, timed from the server's own ball positions and your
+  ping, so the game's own parry runs as if you pressed it. A triggerbot for balls handed to you up close,
+  clash spam, a Slashes of Fury burst, a wait while Infinity, Time Hole or Freeze holds the ball, and your
+  ability as a last save. Auto curve picks who gets the ball (the one with least time to react, nearest,
+  farthest, random, or a name you type) without ever moving your view. Presets, timing jitter and a hit
+  chance if you want it to look human. Ball ESP with its target and a time-to-impact readout, playtime
+  rewards and free wheel spins claimed (never a paid spin), and any sword in the game on your character,
+  seen only by you. Auto parry is on by default.
 - **Keys** and **Settings**: every key on a keyboard you can click, themes, scale, configs, and share
   codes that give someone else your whole setup exactly as it runs (a code that was cut short or damaged
   in a paste says so).
