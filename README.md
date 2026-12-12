@@ -159,6 +159,10 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   paychecks), eggs, gifts and potions if you want them, neons, the pet pen, trades with your own accounts, a
   licence quiz solver and a Discord webhook. The game's pop-ups are shut and its questions answered for you:
   never yes to a trip away or anything that costs. Robux is never asked for.
+  The gingerbread sweep plans a short route over the rink, stands on the ice at every stop, never drops you in
+  the void, sends a refused piece again on the spot and slows down by itself on a busy server; it says so when
+  today's gingerbread limit is reached. No white loading screens on the hub's own trips, and eating and drinking
+  as a baby go through without the "Feed Me / Feed Pet" question stopping them.
 - **Keys** and **Settings**: every key on a keyboard you can click, themes, scale, configs, and share
   codes that give someone else your whole setup exactly as it runs (a code that was cut short or damaged
   in a paste says so).
