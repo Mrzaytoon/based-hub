@@ -128,6 +128,10 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   mob and boss and hunts the ones your bees can take for their loot, keeping away from all of them at once;
   the farm stays out of a field with a Vicious Bee or anything too strong. A lighter-game switch, the
   session's numbers, and reports to your own Discord webhook. Robux and trades are never touched.
+  Tokens are taken near instantly in the order that pays most, before each one runs out; tokens thrown up out of
+  reach are flown to; a field full of tokens is swept in a rush, and a heap of them in another field is fetched.
+  It walks round trees, pots and fences and never stays stuck. A Crafting section runs the Blender: it orders
+  what you pick and collects it when it is done.
 - **Steal An Egg**: an auto farm. It steals eggs past the guards, plants and hatches them, wears the best
   and rides the treadmill for speed; it walks for real at the speed the server allows (one account went
   from 0 to 721 money a second without losing an egg).
