@@ -1,9 +1,9 @@
 {
  "format": 1,
- "build": "20261212.2152",
- "commit": "d2e4cb28189e3820d73cad25373e0a8519201991",
+ "build": "20261213.0021",
+ "commit": "c00c30c8b8de2bd914ff1e458912ae1853abdf46",
  "hub": {
-  "size": 3358904
+  "size": 3376434
  },
  "files": {
   "fonts/Archivo-ExpandedBlack.ttf": {
