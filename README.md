@@ -33,7 +33,10 @@ can be changed in the hub (Keys tab, or right-click a toggle).
 
 ## What is in it
 
-- **Combat**: aim assist with its own field of view, smoothing, lead and target rules; a triggerbot.
+- **Combat**: a hard lock that stays on someone however fast either of you moves, or sticky aim that
+  follows them while your own mouse still moves it; silent aim (your shots go to them, your camera stays
+  put; it says in the tab whether this game's guns can be reached); field of view, smoothing, lead and
+  target rules; a triggerbot.
 - **Visuals**: player ESP (boxes, names, health, distance, skeletons, off-screen arrows) out to
   any range, locked on the body at any speed (deep in the void too) and never switching itself off. It is
   drawn the Unnamed way as it comes (a thin box with a dark edge, gradients across the box, the fill and the
@@ -49,7 +52,8 @@ can be changed in the hub (Keys tab, or right-click a toggle).
 - **Movement**: speed, jump,
   noclip, click teleport, anti trip, no player collisions (nobody can push or fling you), and a void
   that cannot kill you.
-- **Players**: watch, teleport to, and mark players as friends, targets or hidden.
+- **Players**: a panel on a key (**P**) with everyone in the server: view, go to, target or whitelist.
+  No aim of the hub's ever touches someone whitelisted.
 - **Server**: rejoin, hop, FPS cap.
 - **Music**: search SoundCloud and Audius, play your own files or a link; queue, likes, playlists,
   history, sound shaping. Lyrics in time, word by word; a player on screen (tap the cover: big or
@@ -58,7 +62,8 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   turn the game down to any level). **Music on this PC**: see and control Spotify, Apple Music or a
   browser from the game (Music › Set up, then Win+R, paste, Enter).
 - **You**: headless, a Korblox leg, a body material, a body colour or a rainbow, see-through, hats and
-  clothes off, a trail, a glow outline, an aura, footstep effects; picture looks (Cinematic, Warm, Cold,
+  clothes off, a trail, a glow outline, 14 auras to mix (fire, storm, frost, runes, petals and more), footstep
+  effects; 48 skies picked from pictures; picture looks (Cinematic, Warm, Cold,
   Noir, Vapor, Vivid), bloom, colour grade, sun rays, blur, motion blur and depth of field. Only you see
   them.
 - **Da Hood**: locked for now.
