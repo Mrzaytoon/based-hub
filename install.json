@@ -1,9 +1,9 @@
 {
  "format": 1,
- "build": "20261223.1923",
- "commit": "97a48f8de74cb66c0a4b18ebcddee877a3c6aa1b",
+ "build": "20261223.2149",
+ "commit": "2a42e711646cdacc0a8f63e56e0513ad4c5ba20c",
  "hub": {
-  "size": 3721188
+  "size": 3811635
  },
  "files": {
   "fonts/Archivo-ExpandedBlack.ttf": {
@@ -90,6 +90,46 @@
    "size": 322,
    "stamp": "0a2b8705"
   },
+  "img/fx_burn1_16d9ea07.png": {
+   "size": 265529,
+   "stamp": "16d9ea07"
+  },
+  "img/fx_burn2_5d8cf584.png": {
+   "size": 269261,
+   "stamp": "5d8cf584"
+  },
+  "img/fx_dust_0e3a4630.png": {
+   "size": 689768,
+   "stamp": "0e3a4630"
+  },
+  "img/fx_flame_a_3f38d998.png": {
+   "size": 1100454,
+   "stamp": "3f38d998"
+  },
+  "img/fx_flare_71e78fa0.png": {
+   "size": 7088,
+   "stamp": "71e78fa0"
+  },
+  "img/fx_jet_43fd3bdf.png": {
+   "size": 1016639,
+   "stamp": "43fd3bdf"
+  },
+  "img/fx_mist_3373cf11.png": {
+   "size": 270027,
+   "stamp": "3373cf11"
+  },
+  "img/fx_plasma_3b092492.png": {
+   "size": 952796,
+   "stamp": "3b092492"
+  },
+  "img/fx_tongue_8f37d5a8.png": {
+   "size": 133851,
+   "stamp": "8f37d5a8"
+  },
+  "img/fx_warp_d959ef84.png": {
+   "size": 192103,
+   "stamp": "d959ef84"
+  },
   "img/glow_b92f0e11.png": {
    "size": 9125,
    "stamp": "b92f0e11"
@@ -161,6 +201,42 @@
   "sfx/bh_close.ogg": {
    "size": 9915,
    "stamp": "827837c5"
+  },
+  "sfx/bh_fly2_boom.ogg": {
+   "size": 97948,
+   "stamp": "6aea72a6"
+  },
+  "sfx/bh_fly2_buffet.ogg": {
+   "size": 76767,
+   "stamp": "f228fb1f"
+  },
+  "sfx/bh_fly2_fire.ogg": {
+   "size": 198316,
+   "stamp": "3bdd0bc7"
+  },
+  "sfx/bh_fly2_jump.ogg": {
+   "size": 281278,
+   "stamp": "20834761"
+  },
+  "sfx/bh_fly2_launch.ogg": {
+   "size": 92781,
+   "stamp": "e9cb80c8"
+  },
+  "sfx/bh_fly2_roar.ogg": {
+   "size": 182250,
+   "stamp": "83175339"
+  },
+  "sfx/bh_fly2_rumble.ogg": {
+   "size": 40962,
+   "stamp": "46ebc9ed"
+  },
+  "sfx/bh_fly2_surge.ogg": {
+   "size": 73886,
+   "stamp": "d34ef80b"
+  },
+  "sfx/bh_fly2_warn.ogg": {
+   "size": 13538,
+   "stamp": "397087bb"
   },
   "sfx/bh_fly_boom.ogg": {
    "size": 37960,
