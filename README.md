@@ -41,7 +41,12 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   in one click (Unnamed, Unnamed glow, Clean, Pro, Neon, Minimal, Classic); a box never blows up when a body
   is knocked or broken apart. A crosshair; lighting, an atmosphere, an ambient colour, exposure, a fog
   colour, no shadows, and a plain world for more frames.
-- **Movement**: animated flight from a charged launch up through the sound barrier, speed, jump,
+- **Flight v2**: hold Space and the ground shakes and lifts around you, let go and it blasts you up. Hold
+  any direction and the speed keeps building: a warning, the sound barrier, then the air around you burns,
+  more with every step, until a cut scene takes you billions of studs the way you look and out again with a
+  sonic boom (Backspace skips it, or takes you back). Three flight styles: BASED, Viltrumite and Sinister.
+  Every part has a switch of its own.
+- **Movement**: speed, jump,
   noclip, click teleport, anti trip, no player collisions (nobody can push or fling you), and a void
   that cannot kill you.
 - **Players**: watch, teleport to, and mark players as friends, targets or hidden.

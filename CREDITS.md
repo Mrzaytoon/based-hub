@@ -15,6 +15,12 @@ The hub's code is its author's. What it is drawn and heard with:
   fonts above.
 - **Flight sounds**: the landing and the wind were synthesized for this project. The sonic boom
   and the take-off were supplied by the hub's author, who has permission to use them.
+- **Flight v2 sounds** (`bh_fly2_*`): mixed for this project from real recordings, cut, layered and
+  changed: Space Shuttle STS-131 and Atlas V/SDO launch sound, courtesy of NASA (public domain); a Saab
+  J35D Draken passing, [Work With Sounds / Torsten Nilsson](https://commons.wikimedia.org/wiki/File:WWS_SaabJ35DDraken8211passingtwotimes.ogg),
+  and a thunderclap, [Richard Humphries](https://commons.wikimedia.org/wiki/File:Nosferatu_thunderclap_-_Richard_Humphries.wav),
+  both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). NASA does not endorse this project.
+- **Flight v2 fire, dust and vapour** (`fx_*`): frames of a fluid simulation made for this project.
 - **Flight animations**: Roblox marketplace animations, played by id. They belong to their makers.
 - **Flight effects** (`BasedHub/fx/bh_flight_pack.lua`): particle settings rebuilt from captures
   of two Roblox flight games, drawing Roblox textures by id. Those effects and textures belong to
