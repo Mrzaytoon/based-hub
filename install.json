@@ -1,9 +1,9 @@
 {
  "format": 1,
- "build": "20261223.2149",
- "commit": "2a42e711646cdacc0a8f63e56e0513ad4c5ba20c",
+ "build": "20261224.0252",
+ "commit": "8d79f52bad5e5ea5bad6be7ff2c9752ee6a0258a",
  "hub": {
-  "size": 3811635
+  "size": 3885721
  },
  "files": {
   "fonts/Archivo-ExpandedBlack.ttf": {
@@ -65,6 +65,46 @@
   "img/arrow_2978718f.png": {
    "size": 1144,
    "stamp": "2978718f"
+  },
+  "img/au_bolt_ea0ef62b.png": {
+   "size": 138979,
+   "stamp": "ea0ef62b"
+  },
+  "img/au_bubble_2cc9976f.png": {
+   "size": 6842,
+   "stamp": "2cc9976f"
+  },
+  "img/au_feather_52262cb3.png": {
+   "size": 2181,
+   "stamp": "52262cb3"
+  },
+  "img/au_flake_b31a4352.png": {
+   "size": 8897,
+   "stamp": "b31a4352"
+  },
+  "img/au_halo_36ed012f.png": {
+   "size": 15727,
+   "stamp": "36ed012f"
+  },
+  "img/au_heart_c07b4bf5.png": {
+   "size": 1727,
+   "stamp": "c07b4bf5"
+  },
+  "img/au_petal_649e3605.png": {
+   "size": 1724,
+   "stamp": "649e3605"
+  },
+  "img/au_rune_6b3058c0.png": {
+   "size": 208225,
+   "stamp": "6b3058c0"
+  },
+  "img/au_seal_c2565022.png": {
+   "size": 252324,
+   "stamp": "c2565022"
+  },
+  "img/au_star_b9ee9bf7.png": {
+   "size": 2348,
+   "stamp": "b9ee9bf7"
   },
   "img/chevron_5862bda1.png": {
    "size": 1139,
