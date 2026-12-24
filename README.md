@@ -156,6 +156,15 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   from 0 to 721 money a second without losing an egg).
 - **Snipe For Animals**: an auto farm in tabs of its own. Every shot taken the moment the lock is ready,
   range training with every x2 taken, pets, the shop, bounties and rewards; the game's pop-ups shut.
+- **Survive 99 Nights** (99 Nights in the Forest): the whole camp run for you, from where you stand. Anything on
+  the map comes to you, the camp, the fire or the workbench in one go, things inside the caves too; every chest
+  is opened from afar, and coins, ammo, flowers and the best gear come by themselves. A Tree Aura as far as you
+  set it (the whole map if you like), Kill and Mob Auras that only work with the right tool in your hand, and
+  Rapid Fire for any gun. The Day Farm takes a fresh camp to a finished one: fire, children, workbench, beds.
+  The children are fetched, fed, befriended and given what they ask for; the Pelt Trader gets his pelt, hunted if
+  you allow it. Auto cooking, a pot that knows its meals, fishing without a mini-game, biofuel, planting,
+  building in a circle, the stronghold, ESP, God Mode, and the game's own questions answered (never one that
+  costs you something). Rescuing, the stronghold and a few trips for the children move you; the rest does not.
 - **Build an Internet Cafe**: an autopilot. It orders, places and upgrades computers, desks, chairs
   and consoles within what the room, the power and the money allow, seats and serves customers, helps
   with tech trouble, cleans, takes payments, runs snacks and staff, buys rooms and takes a loan when it
